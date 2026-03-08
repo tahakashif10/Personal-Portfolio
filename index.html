@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taha | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background: subtle lines pattern -->
+  <div class="bg-lines" aria-hidden="true">
+    <svg class="bg-lines-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+      <line x1="0" y1="80" x2="1200" y2="80" stroke="rgba(34,211,238,0.06)" stroke-width="1"/>
+      <line x1="0" y1="220" x2="1000" y2="220" stroke="rgba(59,130,246,0.06)" stroke-width="1"/>
+      <line x1="100" y1="400" x2="1100" y2="400" stroke="rgba(34,211,238,0.05)" stroke-width="1"/>
+      <line x1="0" y1="550" x2="1200" y2="550" stroke="rgba(59,130,246,0.06)" stroke-width="1"/>
+      <line x1="150" y1="0" x2="150" y2="800" stroke="rgba(34,211,238,0.05)" stroke-width="1"/>
+      <line x1="700" y1="100" x2="700" y2="800" stroke="rgba(59,130,246,0.05)" stroke-width="1"/>
+      <line x1="0" y1="0" x2="400" y2="300" stroke="rgba(34,211,238,0.04)" stroke-width="1"/>
+      <line x1="800" y1="0" x2="1200" y2="400" stroke="rgba(59,130,246,0.04)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a href="#hero" class="nav-logo">Taha</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section - Noxfolio style: profile + intro + CTAs -->
+  <section id="hero" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Taha</h1>
+        <p class="hero-title">Beginner Web Developer</p>
+        <p class="hero-intro">
+          I build websites using HTML, CSS, JavaScript, PHP, and Laravel.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-image-placeholder" aria-hidden="true">
+          <span>Photo</span>
+        </div>
+      </div>
+    </div>
+    <!-- Stats bar - Noxfolio style -->
+    <div class="hero-stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="6">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Skills</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">A bit about my journey</p>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            I am a beginner web developer currently improving my skills while building real projects.
+            I enjoy turning ideas into clean, functional websites and learning new technologies along the way.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section - small boxes -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <p class="section-subtitle">Technologies I work with</p>
+      <div class="skills-grid">
+        <span class="skill-box">HTML</span>
+        <span class="skill-box">CSS</span>
+        <span class="skill-box">JavaScript</span>
+        <span class="skill-box">PHP</span>
+        <span class="skill-box">Laravel</span>
+        <span class="skill-box">MySQL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">Latest Works</h2>
+      <p class="section-subtitle">Projects I'm building</p>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3 class="project-title">Gym Website</h3>
+          <p class="project-desc">A fitness and gym landing page with classes and membership info.</p>
+          <span class="project-badge">Coming Soon</span>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary">Live Demo</a>
+            <a href="#" class="btn btn-outline">Source Code</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3 class="project-title">Restaurant Website</h3>
+          <p class="project-desc">Menu, reservations, and gallery for a restaurant business.</p>
+          <span class="project-badge">Coming Soon</span>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary">Live Demo</a>
+            <a href="#" class="btn btn-outline">Source Code</a>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3 class="project-title">To-Do App</h3>
+          <p class="project-desc">A simple task manager to add, complete, and remove tasks.</p>
+          <span class="project-badge">Coming Soon</span>
+          <div class="project-buttons">
+            <a href="#" class="btn btn-primary">Live Demo</a>
+            <a href="#" class="btn btn-outline">Source Code</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <!-- To receive emails: sign up at https://formspree.io, create a form with your email, then replace YOUR_FORM_ID below with your Formspree form ID -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Let's talk for your next project</p>
+      <form class="contact-form" id="contactForm" action="https://formspree.io/f/xqeyekke" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Taha. Built with HTML, CSS & JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
